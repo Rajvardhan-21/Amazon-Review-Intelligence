@@ -1,0 +1,36 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Frontend dependencies & production build
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Environment & secrets
+.env
+*.env.local
+.env.*.local
+
+# Large datasets, trained model weights & runtime caches (exceeds GitHub 100 MB limit)
+backend/data/raw/
+backend/data/cleaned/
+backend/data/models/
+backend/data/cache/
+*.parquet
+*.safetensors
+*.pt
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
