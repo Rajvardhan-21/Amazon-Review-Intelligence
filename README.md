@@ -10,10 +10,10 @@ An advanced, commercial-grade analytics platform designed to transform large-sca
 
 ## 🌐 Project Links
 
-| Component | Local URL |
-|---|---|
-| 💻 Frontend | http://localhost:5173 |
-| ⚙️ Backend | http://localhost:8000 |
+| Component   | Local URL                                      |
+| ----------- | ---------------------------------------------- |
+| 💻 Frontend | [http://localhost:5173](http://localhost:5173) |
+| ⚙️ Backend  | [http://localhost:8000/docs](http://localhost:8000/docs) |
 
 ---
 
