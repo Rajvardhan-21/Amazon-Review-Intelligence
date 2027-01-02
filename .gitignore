@@ -34,7 +34,3 @@ backend/data/cache/
 Thumbs.db
 .vscode/
 .idea/
-
-# Netlify local state
-.netlify/
-.netlify
